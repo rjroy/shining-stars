@@ -1,6 +1,86 @@
 {
   "schema_version": 2,
   "songs": {
+    "seven-years-of-gray": {
+      "source": "data/music/Seven Years of Gray.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "ready-to-begin": {
+      "source": "data/music/Ready to Begin.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "one-chord": {
+      "source": "data/music/One Chord.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "locked-in-sacred-space": {
+      "source": "data/music/Locked in Sacred Space.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "each-others-answer": {
+      "source": "data/music/Each Others Answer.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "stories-make-space": {
+      "source": "data/music/Stories Make Space.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "margaret-and-daniel": {
+      "source": "data/music/Margaret and Daniel.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "two-halves-one-soul": {
+      "source": "data/music/Two Halves One Soul.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "the-door-opens": {
+      "source": "data/music/The Door Opens.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
+    "walking-together": {
+      "source": "data/music/Walking Together.mp3",
+      "difficulties": {
+        "easy": { "minimum_delta": 384, "stride": 1 },
+        "normal": { "minimum_delta": 256, "stride": 1 },
+        "hard": { "minimum_delta": 128, "stride": 1 }
+      }
+    },
     "it-was-just-a-game": {
       "source": "data/music/It Was Just a Game.mp3",
       "difficulties": {

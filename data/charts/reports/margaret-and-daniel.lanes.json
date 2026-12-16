@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.5083333333333333,
+      "baselineHandCounts": [
+        191,
+        192
+      ],
+      "baselineLaneCounts": [
+        64,
+        127,
+        128,
+        64
+      ],
+      "baselineLaneShares": [
+        0.1671018276762402,
+        0.33159268929503916,
+        0.3342036553524804,
+        0.1671018276762402
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7666666666666667,
+      "candidateHandCounts": [
+        191,
+        192
+      ],
+      "candidateLaneCounts": [
+        95,
+        96,
+        96,
+        96
+      ],
+      "candidateLaneShares": [
+        0.24804177545691905,
+        0.2506527415143603,
+        0.2506527415143603,
+        0.2506527415143603
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.375,
+      "noteCount": 383,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 225,
+      "stablePitchCoverage": 0.587467362924282,
+      "stableUnequalPitchAdjacentPairs": 120,
+      "unknownPitchCount": 158
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.5186915887850467,
+      "baselineHandCounts": [
+        320,
+        318
+      ],
+      "baselineLaneCounts": [
+        107,
+        213,
+        212,
+        106
+      ],
+      "baselineLaneShares": [
+        0.1677115987460815,
+        0.3338557993730408,
+        0.3322884012539185,
+        0.16614420062695925
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7897196261682243,
+      "candidateHandCounts": [
+        318,
+        320
+      ],
+      "candidateLaneCounts": [
+        158,
+        160,
+        161,
+        159
+      ],
+      "candidateLaneShares": [
+        0.2476489028213166,
+        0.2507836990595611,
+        0.25235109717868337,
+        0.24921630094043887
+      ],
+      "candidateLongestLaneRun": 3,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 638,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 385,
+      "stablePitchCoverage": 0.603448275862069,
+      "stableUnequalPitchAdjacentPairs": 214,
+      "unknownPitchCount": 253
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.46405228758169936,
+      "baselineHandCounts": [
+        233,
+        234
+      ],
+      "baselineLaneCounts": [
+        78,
+        155,
+        156,
+        78
+      ],
+      "baselineLaneShares": [
+        0.1670235546038544,
+        0.33190578158458245,
+        0.3340471092077088,
+        0.1670235546038544
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.8366013071895425,
+      "candidateHandCounts": [
+        233,
+        234
+      ],
+      "candidateLaneCounts": [
+        116,
+        117,
+        117,
+        117
+      ],
+      "candidateLaneShares": [
+        0.24839400428265523,
+        0.2505353319057816,
+        0.2505353319057816,
+        0.2505353319057816
+      ],
+      "candidateLongestLaneRun": 3,
+      "candidateWorstRolling32Concentration": 0.375,
+      "noteCount": 467,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 279,
+      "stablePitchCoverage": 0.5974304068522484,
+      "stableUnequalPitchAdjacentPairs": 153,
+      "unknownPitchCount": 188
+    }
+  },
+  "pitch_analysis_key": "9a6c73e5c269aeb044656d69685f8d472e0fd4eaaa3250b8cc7fb9b18ecff040",
+  "schema_version": 1,
+  "song_id": "margaret-and-daniel",
+  "source_sha256": "4f1ee33a1f3aedcc987549a5efa1462d10acbe39f4d7069cf1ff5169a01fd0f1"
+}

@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.43795620437956206,
+      "baselineHandCounts": [
+        169,
+        168
+      ],
+      "baselineLaneCounts": [
+        57,
+        112,
+        112,
+        56
+      ],
+      "baselineLaneShares": [
+        0.16913946587537093,
+        0.3323442136498516,
+        0.3323442136498516,
+        0.1661721068249258
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7299270072992701,
+      "candidateHandCounts": [
+        170,
+        167
+      ],
+      "candidateLaneCounts": [
+        85,
+        85,
+        85,
+        82
+      ],
+      "candidateLaneShares": [
+        0.2522255192878338,
+        0.2522255192878338,
+        0.2522255192878338,
+        0.2433234421364985
+      ],
+      "candidateLongestLaneRun": 5,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 337,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 230,
+      "stablePitchCoverage": 0.6824925816023739,
+      "stableUnequalPitchAdjacentPairs": 137,
+      "unknownPitchCount": 107
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.49361702127659574,
+      "baselineHandCounts": [
+        290,
+        289
+      ],
+      "baselineLaneCounts": [
+        97,
+        193,
+        193,
+        96
+      ],
+      "baselineLaneShares": [
+        0.16753022452504318,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16580310880829016
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.6851063829787234,
+      "candidateHandCounts": [
+        291,
+        288
+      ],
+      "candidateLaneCounts": [
+        145,
+        146,
+        145,
+        143
+      ],
+      "candidateLaneShares": [
+        0.2504317789291883,
+        0.25215889464594127,
+        0.2504317789291883,
+        0.2469775474956822
+      ],
+      "candidateLongestLaneRun": 6,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 579,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 416,
+      "stablePitchCoverage": 0.7184801381692574,
+      "stableUnequalPitchAdjacentPairs": 235,
+      "unknownPitchCount": 163
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.5074626865671642,
+      "baselineHandCounts": [
+        255,
+        255
+      ],
+      "baselineLaneCounts": [
+        85,
+        170,
+        170,
+        85
+      ],
+      "baselineLaneShares": [
+        0.16666666666666666,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.6716417910447762,
+      "candidateHandCounts": [
+        256,
+        254
+      ],
+      "candidateLaneCounts": [
+        127,
+        129,
+        128,
+        126
+      ],
+      "candidateLaneShares": [
+        0.24901960784313726,
+        0.2529411764705882,
+        0.25098039215686274,
+        0.24705882352941178
+      ],
+      "candidateLongestLaneRun": 6,
+      "candidateWorstRolling32Concentration": 0.4375,
+      "noteCount": 510,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 367,
+      "stablePitchCoverage": 0.7196078431372549,
+      "stableUnequalPitchAdjacentPairs": 201,
+      "unknownPitchCount": 143
+    }
+  },
+  "pitch_analysis_key": "dea74f6deca013454e4dedab78caefb3b6c5a22cd097c2c2fb21d898f50fa658",
+  "schema_version": 1,
+  "song_id": "walking-together",
+  "source_sha256": "bec5a4dbe7aa00f183030e7a6cd64aacd0c49cd2216326cb114141e26048df74"
+}

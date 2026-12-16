@@ -1,6 +1,6 @@
-# Observatory collection medallions — approved artwork
+# Observatory collection medallions
 
-**Status: The user approved the four exact source artworks and authorized padded derivatives and runtime integration. The recorded hashes identify the approved sources. Source approval is separate from runtime visual acceptance.**
+**Status: The user approved the four previously delivered source artworks and authorized their padded derivatives and runtime integration. The user separately approved the exact Resonance WebP, which the catalog now references. The recorded hashes identify the approved files. Artwork approval is separate from runtime visual acceptance.**
 
 ## Shared direction
 
@@ -78,3 +78,18 @@ git show 4bb15d1:assets/authoring/observatory-medallions/lyra-of-brightvale.png 
 | Halloween | `assets/production/observatory-medallions/halloween.webp` | 1024×1024 / 706,208 | `0b26b9aa345ec6290ffc4a9c1399f1ee93b93b249cb0656e7555bb6a921464a6` | min 0, max 1 |
 
 Each derivative matched its separate scratch build byte-for-byte at the time of its export. Halloween also decoded through `dwebp` **1.6.0** to the exact padded 8-bit RGBA pixels. The >1% alpha bounds in the common 1024 canvas are Lyra `780×797+122+112`, Christmas `750×813+137+106`, Outside Worlds `788×807+118+109`, and Halloween `739×803+142+105`. Light and dark composites at 188, 165, and 68 px showed recognizable motifs and no visible square matte or edge fringe. Halloween's decoded WebP matched the padded source inspection previews pixel-for-pixel. These are asset checks, not runtime visual acceptance.
+
+## Resonance: approved production artwork
+
+Two interlaced, crystalline eighth notes in turquoise and coral share a point of gold light, suggesting two voices forming one chord. The gold astrolabe frame and indigo star field follow the Observatory collection direction. One native OpenAI `image_gen` attempt through Codex CLI **0.174.0** under a ChatGPT subscription on **2026-12-15** (local time) used a reference strip of Lyra of Brightvale, Outside Worlds, and Halloween. The image model was not reported. The native PNG was preserved byte-for-byte from `/home/rjroy/.codex/generated_images/01a27d31-28e2-7952-97d7-de51f402f5b9/exec-00298dcb-ca1a-40a1-9ae7-b36f693dba0f.png`.
+
+| File | Format and size | SHA-256 |
+|---|---|---|
+| [`resonance.png`](resonance.png) | 1254×1254, 8-bit sRGB RGBA PNG, 2,257,132 bytes | `397df56144478768a24c03bf1d17cee69a261db406433c1208833735abf10adc` |
+| [`resonance.webp`](../../production/observatory-medallions/resonance.webp) | 1024×1024, 8-bit sRGB RGBA lossless WebP, 830,122 bytes | `6a4bd615a002392d09631557ac3f2414cd78b5e2f863a6fef753df4adeaafb9c` |
+
+Both files decode with alpha 0–255. The source has tight padding at the top finial: the >1% alpha bounds are `1194×1238+26+1`, and no source border pixel exceeds 1/255 alpha. The standard padded derivative has transparent borders and >1% alpha bounds of `802×830+109+92`. The frame is slightly bolder than the siblings, but the two notes read separately at 172 and 165 px, down to 68 px. Side-by-side inspection on light and dark backgrounds at 188, 172, 165, 88, and 68 px showed no visible clipped tip, square matte, or fringe. This was a display-size asset check, not an in-game integration check.
+
+Build into a separate output directory with `bash assets/authoring/observatory-medallions/build-runtime-assets.sh assets/authoring/observatory-medallions/resonance.png "$output_dir"`. Two builds with ImageMagick **7.1.2-36** and `cwebp` **1.6.0** matched byte-for-byte. `dwebp` **1.6.0** decoded the candidate to exactly the resized and padded RGBA pixels.
+
+**Approval and integration:** The user approved the exact WebP shown above and authorized catalog integration (“ya that'll work yes”). The `resonance` collection in [`data/catalog.json`](../../../data/catalog.json) now references `resonance.webp`. This approval does not constitute runtime visual acceptance.

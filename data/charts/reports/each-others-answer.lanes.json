@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.5170068027210885,
+      "baselineHandCounts": [
+        113,
+        114
+      ],
+      "baselineLaneCounts": [
+        38,
+        75,
+        76,
+        38
+      ],
+      "baselineLaneShares": [
+        0.16740088105726872,
+        0.3303964757709251,
+        0.33480176211453744,
+        0.16740088105726872
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.782312925170068,
+      "candidateHandCounts": [
+        115,
+        112
+      ],
+      "candidateLaneCounts": [
+        57,
+        58,
+        57,
+        55
+      ],
+      "candidateLaneShares": [
+        0.2511013215859031,
+        0.2555066079295154,
+        0.2511013215859031,
+        0.2422907488986784
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 227,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 188,
+      "stablePitchCoverage": 0.8281938325991189,
+      "stableUnequalPitchAdjacentPairs": 147,
+      "unknownPitchCount": 39
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.5222672064777328,
+      "baselineHandCounts": [
+        194,
+        192
+      ],
+      "baselineLaneCounts": [
+        65,
+        129,
+        128,
+        64
+      ],
+      "baselineLaneShares": [
+        0.16839378238341968,
+        0.33419689119170987,
+        0.3316062176165803,
+        0.16580310880829016
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7935222672064778,
+      "candidateHandCounts": [
+        193,
+        193
+      ],
+      "candidateLaneCounts": [
+        96,
+        97,
+        97,
+        96
+      ],
+      "candidateLaneShares": [
+        0.24870466321243523,
+        0.25129533678756477,
+        0.25129533678756477,
+        0.24870466321243523
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 386,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 329,
+      "stablePitchCoverage": 0.8523316062176166,
+      "stableUnequalPitchAdjacentPairs": 247,
+      "unknownPitchCount": 57
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.45454545454545453,
+      "baselineHandCounts": [
+        152,
+        152
+      ],
+      "baselineLaneCounts": [
+        51,
+        101,
+        101,
+        51
+      ],
+      "baselineLaneShares": [
+        0.16776315789473684,
+        0.33223684210526316,
+        0.33223684210526316,
+        0.16776315789473684
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7929292929292929,
+      "candidateHandCounts": [
+        154,
+        150
+      ],
+      "candidateLaneCounts": [
+        76,
+        78,
+        75,
+        75
+      ],
+      "candidateLaneShares": [
+        0.25,
+        0.2565789473684211,
+        0.24671052631578946,
+        0.24671052631578946
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.375,
+      "noteCount": 304,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 258,
+      "stablePitchCoverage": 0.8486842105263158,
+      "stableUnequalPitchAdjacentPairs": 198,
+      "unknownPitchCount": 46
+    }
+  },
+  "pitch_analysis_key": "5a053d7e65715a0f39d91dd5ec55e6819cd9e881b1c2fe01a56c541c330a7436",
+  "schema_version": 1,
+  "song_id": "each-others-answer",
+  "source_sha256": "193e7d87ead6deb9f2139b36b4362656d25a6983d61c3f55e20761933121b452"
+}
