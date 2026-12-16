@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.43315508021390375,
+      "baselineHandCounts": [
+        165,
+        165
+      ],
+      "baselineLaneCounts": [
+        55,
+        110,
+        110,
+        55
+      ],
+      "baselineLaneShares": [
+        0.16666666666666666,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7433155080213903,
+      "candidateHandCounts": [
+        165,
+        165
+      ],
+      "candidateLaneCounts": [
+        83,
+        82,
+        83,
+        82
+      ],
+      "candidateLaneShares": [
+        0.2515151515151515,
+        0.24848484848484848,
+        0.2515151515151515,
+        0.24848484848484848
+      ],
+      "candidateLongestLaneRun": 5,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 330,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 273,
+      "stablePitchCoverage": 0.8272727272727273,
+      "stableUnequalPitchAdjacentPairs": 187,
+      "unknownPitchCount": 57
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.5028409090909091,
+      "baselineHandCounts": [
+        374,
+        373
+      ],
+      "baselineLaneCounts": [
+        125,
+        249,
+        249,
+        124
+      ],
+      "baselineLaneShares": [
+        0.16733601070950468,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16599732262382866
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7017045454545454,
+      "candidateHandCounts": [
+        377,
+        370
+      ],
+      "candidateLaneCounts": [
+        188,
+        189,
+        186,
+        184
+      ],
+      "candidateLaneShares": [
+        0.25167336010709507,
+        0.25301204819277107,
+        0.24899598393574296,
+        0.2463186077643909
+      ],
+      "candidateLongestLaneRun": 6,
+      "candidateWorstRolling32Concentration": 0.5,
+      "noteCount": 747,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 627,
+      "stablePitchCoverage": 0.8393574297188755,
+      "stableUnequalPitchAdjacentPairs": 352,
+      "unknownPitchCount": 120
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.5341880341880342,
+      "baselineHandCounts": [
+        236,
+        237
+      ],
+      "baselineLaneCounts": [
+        79,
+        157,
+        158,
+        79
+      ],
+      "baselineLaneShares": [
+        0.16701902748414377,
+        0.33192389006342493,
+        0.33403805496828753,
+        0.16701902748414377
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7393162393162394,
+      "candidateHandCounts": [
+        237,
+        236
+      ],
+      "candidateLaneCounts": [
+        118,
+        119,
+        119,
+        117
+      ],
+      "candidateLaneShares": [
+        0.24947145877378435,
+        0.25158562367864695,
+        0.25158562367864695,
+        0.24735729386892177
+      ],
+      "candidateLongestLaneRun": 7,
+      "candidateWorstRolling32Concentration": 0.4375,
+      "noteCount": 473,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 387,
+      "stablePitchCoverage": 0.8181818181818182,
+      "stableUnequalPitchAdjacentPairs": 234,
+      "unknownPitchCount": 86
+    }
+  },
+  "pitch_analysis_key": "cd5de901bef8a9e8c100e9b11f851e349d9d6baa4fe48af6a5abc9618346d3f9",
+  "schema_version": 1,
+  "song_id": "the-door-opens",
+  "source_sha256": "b29e992ac0d84b3be3070afa5e596800a443ffa504b62314a7f15abf75379838"
+}

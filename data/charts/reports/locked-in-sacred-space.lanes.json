@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.46534653465346537,
+      "baselineHandCounts": [
+        135,
+        135
+      ],
+      "baselineLaneCounts": [
+        45,
+        90,
+        90,
+        45
+      ],
+      "baselineLaneShares": [
+        0.16666666666666666,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.8217821782178217,
+      "candidateHandCounts": [
+        135,
+        135
+      ],
+      "candidateLaneCounts": [
+        67,
+        68,
+        68,
+        67
+      ],
+      "candidateLaneShares": [
+        0.24814814814814815,
+        0.2518518518518518,
+        0.2518518518518518,
+        0.24814814814814815
+      ],
+      "candidateLongestLaneRun": 3,
+      "candidateWorstRolling32Concentration": 0.4375,
+      "noteCount": 270,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 171,
+      "stablePitchCoverage": 0.6333333333333333,
+      "stableUnequalPitchAdjacentPairs": 101,
+      "unknownPitchCount": 99
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.38596491228070173,
+      "baselineHandCounts": [
+        260,
+        261
+      ],
+      "baselineLaneCounts": [
+        87,
+        173,
+        174,
+        87
+      ],
+      "baselineLaneShares": [
+        0.16698656429942418,
+        0.33205374280230326,
+        0.33397312859884837,
+        0.16698656429942418
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7602339181286549,
+      "candidateHandCounts": [
+        262,
+        259
+      ],
+      "candidateLaneCounts": [
+        130,
+        132,
+        130,
+        129
+      ],
+      "candidateLaneShares": [
+        0.2495201535508637,
+        0.2533589251439539,
+        0.2495201535508637,
+        0.2476007677543186
+      ],
+      "candidateLongestLaneRun": 5,
+      "candidateWorstRolling32Concentration": 0.4375,
+      "noteCount": 521,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 337,
+      "stablePitchCoverage": 0.6468330134357005,
+      "stableUnequalPitchAdjacentPairs": 171,
+      "unknownPitchCount": 184
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.45384615384615384,
+      "baselineHandCounts": [
+        173,
+        172
+      ],
+      "baselineLaneCounts": [
+        58,
+        115,
+        115,
+        57
+      ],
+      "baselineLaneShares": [
+        0.1681159420289855,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16521739130434782
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7538461538461538,
+      "candidateHandCounts": [
+        173,
+        172
+      ],
+      "candidateLaneCounts": [
+        85,
+        88,
+        86,
+        86
+      ],
+      "candidateLaneShares": [
+        0.2463768115942029,
+        0.25507246376811593,
+        0.2492753623188406,
+        0.2492753623188406
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.375,
+      "noteCount": 345,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 227,
+      "stablePitchCoverage": 0.6579710144927536,
+      "stableUnequalPitchAdjacentPairs": 130,
+      "unknownPitchCount": 118
+    }
+  },
+  "pitch_analysis_key": "8a1167c54d80e54b2ab54ec54576de9b7df6cc9fc22c6918272c1c773ab11bb5",
+  "schema_version": 1,
+  "song_id": "locked-in-sacred-space",
+  "source_sha256": "23d0a6955c9af61dab3a8a8322d6a9c358e6d2a43134d62d9083ac83d8d1481b"
+}

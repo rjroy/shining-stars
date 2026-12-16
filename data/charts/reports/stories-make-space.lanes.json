@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "easy": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "hard": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    },
+    "normal": {
+      "adaptation_block_notes": 32,
+      "lane_balance": 1,
+      "pitch_following": 3,
+      "repetition_avoidance": 0.25,
+      "wide_jump_avoidance": 0.5
+    }
+  },
+  "mapper_version": "pitch-lanes-v1",
+  "metrics": {
+    "easy": {
+      "baselineExtractedF0DirectionAgreement": 0.45454545454545453,
+      "baselineHandCounts": [
+        194,
+        194
+      ],
+      "baselineLaneCounts": [
+        65,
+        129,
+        129,
+        65
+      ],
+      "baselineLaneShares": [
+        0.16752577319587628,
+        0.3324742268041237,
+        0.3324742268041237,
+        0.16752577319587628
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.6647727272727273,
+      "candidateHandCounts": [
+        196,
+        192
+      ],
+      "candidateLaneCounts": [
+        98,
+        98,
+        96,
+        96
+      ],
+      "candidateLaneShares": [
+        0.25257731958762886,
+        0.25257731958762886,
+        0.24742268041237114,
+        0.24742268041237114
+      ],
+      "candidateLongestLaneRun": 4,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 388,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 273,
+      "stablePitchCoverage": 0.7036082474226805,
+      "stableUnequalPitchAdjacentPairs": 176,
+      "unknownPitchCount": 115
+    },
+    "hard": {
+      "baselineExtractedF0DirectionAgreement": 0.5965665236051502,
+      "baselineHandCounts": [
+        291,
+        291
+      ],
+      "baselineLaneCounts": [
+        97,
+        194,
+        194,
+        97
+      ],
+      "baselineLaneShares": [
+        0.16666666666666666,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.7467811158798283,
+      "candidateHandCounts": [
+        291,
+        291
+      ],
+      "candidateLaneCounts": [
+        145,
+        146,
+        147,
+        144
+      ],
+      "candidateLaneShares": [
+        0.24914089347079038,
+        0.2508591065292096,
+        0.25257731958762886,
+        0.24742268041237114
+      ],
+      "candidateLongestLaneRun": 6,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 582,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 396,
+      "stablePitchCoverage": 0.6804123711340206,
+      "stableUnequalPitchAdjacentPairs": 233,
+      "unknownPitchCount": 186
+    },
+    "normal": {
+      "baselineExtractedF0DirectionAgreement": 0.48223350253807107,
+      "baselineHandCounts": [
+        242,
+        240
+      ],
+      "baselineLaneCounts": [
+        81,
+        161,
+        160,
+        80
+      ],
+      "baselineLaneShares": [
+        0.16804979253112035,
+        0.33402489626556015,
+        0.33195020746887965,
+        0.16597510373443983
+      ],
+      "baselineLongestLaneRun": 1,
+      "baselineWorstRolling32Concentration": 0.34375,
+      "candidateExtractedF0DirectionAgreement": 0.6852791878172588,
+      "candidateHandCounts": [
+        241,
+        241
+      ],
+      "candidateLaneCounts": [
+        120,
+        121,
+        122,
+        119
+      ],
+      "candidateLaneShares": [
+        0.24896265560165975,
+        0.25103734439834025,
+        0.25311203319502074,
+        0.24688796680497926
+      ],
+      "candidateLongestLaneRun": 5,
+      "candidateWorstRolling32Concentration": 0.40625,
+      "noteCount": 482,
+      "rolling32Definition": "maximum lane share over every complete sliding window of 32 notes; no complete windows => null; trailing partial windows excluded",
+      "stablePitchCount": 324,
+      "stablePitchCoverage": 0.6721991701244814,
+      "stableUnequalPitchAdjacentPairs": 197,
+      "unknownPitchCount": 158
+    }
+  },
+  "pitch_analysis_key": "b0f047b2eb9a6d1b98afb70ac271e9c71366abcd255cd1fd2584bb51613f98b9",
+  "schema_version": 1,
+  "song_id": "stories-make-space",
+  "source_sha256": "bb296683725993e5f69581b991a6963b6926ec32da24ed5235c21920d68143ab"
+}
